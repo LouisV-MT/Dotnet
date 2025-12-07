@@ -1,0 +1,48 @@
+﻿<DockPanel xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation">
+    <Menu DockPanel.Dock="Top">
+        <MenuItem Header="File">
+            <MenuItem Header="Export Selected..." Click="MiExport_Click" />
+            <MenuItem Header="Exit" Click="MiExit_Click" />
+        </MenuItem>
+    </Menu>
+
+    <StatusBar DockPanel.Dock="Bottom">
+        <StatusBarItem>
+            <TextBlock Name="LblStatus" Text="Ready" />
+        </StatusBarItem>
+    </StatusBar>
+
+    <Grid Margin="10">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="2*" />
+            <ColumnDefinition Width="1*" />
+        </Grid.ColumnDefinitions>
+
+        <ListView Name="LsvPeople" Grid.Column="0" SelectionChanged="LsvPeople_SelectionChanged" SelectionMode="Extended">
+            <ListView.View>
+                <GridView>
+                    <GridViewColumn Header="Name" DisplayMemberBinding="{Binding Name}" Width="100"/>
+                    <GridViewColumn Header="Age" DisplayMemberBinding="{Binding Age}" Width="50"/>
+                    <GridViewColumn Header="Email" DisplayMemberBinding="{Binding Email}" Width="150"/>
+                </GridView>
+            </ListView.View>
+        </ListView>
+
+        <StackPanel Grid.Column="1" Margin="10,0,0,0">
+            <Label Content="Name:" />
+            <TextBox Name="TbxName" />
+
+            <Label Content="Age:" />
+            <TextBox Name="TbxAge" />
+
+            <Label Content="Email:" />
+            <TextBox Name="TbxEmail" />
+
+            <Button Name="BtnAdd" Content="Add Person" Click="BtnAdd_Click" Margin="0,10,0,0"/>
+            <Button Name="BtnUpdate" Content="Update Selected" Click="BtnUpdate_Click" Margin="0,5,0,0"/>
+            <Button Name="BtnDelete" Content="Delete Selected" Click="BtnDelete_Click" Margin="0,5,0,0"/>
+
+            <Button Name="BtnSort" Content="Sort by Name (LINQ)" Click="BtnSort_Click" Margin="0,20,0,0"/>
+        </StackPanel>
+    </Grid>
+</DockPanel>

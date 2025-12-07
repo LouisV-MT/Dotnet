@@ -3,8 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\Louis\\Desktop\\Schoolwork\\Dotnet\\Dotnet\\Day01PeopleListInFile\\Day01PeopleListInFile\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{DC98B303-246E-4462-82B6-D3850A617977}|Day01PeopleListInFile.csproj|c:\\users\\louis\\desktop\\schoolwork\\dotnet\\dotnet\\day01peoplelistinfile\\day01peoplelistinfile\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DC98B303-246E-4462-82B6-D3850A617977}|Day01PeopleListInFile.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{5EB458E2-4CCF-E06A-317B-2E4403910573}|Day01PeopleListInFile.csproj|c:\\users\\louis\\desktop\\schoolwork\\dotnet\\dotnet\\day01peoplelistinfile\\day01peoplelistinfile\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5EB458E2-4CCF-E06A-317B-2E4403910573}|Day01PeopleListInFile.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EB458E2-4CCF-E06A-317B-2E4403910573}|Day01PeopleListInFile.csproj|c:\\users\\louis\\desktop\\schoolwork\\dotnet\\dotnet\\day01peoplelistinfile\\day01peoplelistinfile\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5EB458E2-4CCF-E06A-317B-2E4403910573}|Day01PeopleListInFile.csproj|solutionrelative:person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EB458E2-4CCF-E06A-317B-2E4403910573}|Day01PeopleListInFile.csproj|c:\\users\\louis\\desktop\\schoolwork\\dotnet\\dotnet\\day01peoplelistinfile\\day01peoplelistinfile\\people.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{5EB458E2-4CCF-E06A-317B-2E4403910573}|Day01PeopleListInFile.csproj|solutionrelative:people.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,16 +34,38 @@
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Louis\\Desktop\\Schoolwork\\Dotnet\\Dotnet\\Day01PeopleListInFile\\Day01PeopleListInFile\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "C:\\Users\\Louis\\Desktop\\Schoolwork\\Dotnet\\Dotnet\\Day01PeopleListInFile\\Day01PeopleListInFile\\Program.cs",
-              "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\Louis\\Desktop\\Schoolwork\\Dotnet\\Dotnet\\Day01PeopleListInFile\\Day01PeopleListInFile\\Program.cs*",
+              "RelativeToolTip": "Program.cs*",
+              "ViewState": "AgIAAJQAAAAAAAAAAAAAALoAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-02T21:47:44.772Z",
+              "WhenOpened": "2025-12-02T22:32:50.114Z",
               "EditorCaption": ""
             },
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{c6f34f0d-7ae5-4f3a-be61-fe0c21ae9eb8}"
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "people.txt",
+              "DocumentMoniker": "C:\\Users\\Louis\\Desktop\\Schoolwork\\Dotnet\\Dotnet\\Day01PeopleListInFile\\Day01PeopleListInFile\\people.txt",
+              "RelativeDocumentMoniker": "people.txt",
+              "ToolTip": "C:\\Users\\Louis\\Desktop\\Schoolwork\\Dotnet\\Dotnet\\Day01PeopleListInFile\\Day01PeopleListInFile\\people.txt",
+              "RelativeToolTip": "people.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-12-02T22:28:32.513Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Person.cs",
+              "DocumentMoniker": "C:\\Users\\Louis\\Desktop\\Schoolwork\\Dotnet\\Dotnet\\Day01PeopleListInFile\\Day01PeopleListInFile\\Person.cs",
+              "RelativeDocumentMoniker": "Person.cs",
+              "ToolTip": "C:\\Users\\Louis\\Desktop\\Schoolwork\\Dotnet\\Dotnet\\Day01PeopleListInFile\\Day01PeopleListInFile\\Person.cs",
+              "RelativeToolTip": "Person.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAUwDQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T21:47:44.772Z",
+              "EditorCaption": ""
             }
           ]
         }

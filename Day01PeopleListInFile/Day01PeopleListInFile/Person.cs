@@ -13,9 +13,10 @@ public class Person
             if (value.Length <2 || value.Length > 100 || value.Contains(";"))
             {
                 throw new ArgumentException("Invalid Name");
-                _name= value;
+                
 
             }
+            _name = value;
         }
 
     }

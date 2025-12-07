@@ -1,0 +1,58 @@
+﻿<Window x:Class="Day04Todo.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Quiz | Todos" Height="450" Width="700">
+    <Grid Margin="10">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="2*" />
+            <ColumnDefinition Width="1.5*" />
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <ListBox Name="LstTodos" Grid.Column="0" Grid.Row="0" Margin="0,0,10,10" 
+                 SelectionChanged="LstTodos_SelectionChanged"/>
+
+        <StackPanel Grid.Column="1" Grid.Row="0">
+            <Label Content="Task:" FontWeight="Bold"/>
+            <TextBox Name="TbxTask" Height="25" Margin="0,0,0,5"/>
+            <Label Content="(1-100 characters only)" FontSize="10" Foreground="Red" Margin="0,-5,0,10"/>
+
+            <DockPanel Margin="0,0,0,10">
+                <Label Content="Difficulty:" FontWeight="Bold"/>
+                <TextBlock Name="LblDiffValue" Text="1" FontWeight="Bold" VerticalAlignment="Center" Margin="5,0"/>
+            </DockPanel>
+            <Slider x:Name="SldrDiff" Minimum="1" Maximum="5" Value="1" 
+                    TickFrequency="1" IsSnapToTickEnabled="True" 
+                    ValueChanged="SldrDiff_ValueChanged"/>
+
+            <Label Content="Due date:" FontWeight="Bold"/>
+            <DatePicker Name="DpDueDate" Margin="0,0,0,10"/>
+
+            <Label Content="Status:" FontWeight="Bold"/>
+            <ComboBox Name="ComboStatus" Margin="0,0,0,10"/>
+        </StackPanel>
+
+        <Grid Grid.Row="1" Grid.ColumnSpan="2">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="Auto"/>
+            </Grid.ColumnDefinitions>
+
+            <Button Name="BtnExport" Content="Export all to file..." Grid.Column="0" Padding="10,5" Click="BtnExport_Click"/>
+
+            <Button Name="BtnAdd" Content="Add" Grid.Column="2" Padding="20,5" Margin="5" Click="BtnAdd_Click"/>
+
+            <Button Name="BtnDelete" Content="Delete" Grid.Column="3" Padding="20,5" Margin="5" 
+                    IsEnabled="False" Click="BtnDelete_Click"/>
+
+            <Button Name="BtnUpdate" Content="Update" Grid.Column="4" Padding="20,5" Margin="5" 
+                    IsEnabled="False" Click="BtnUpdate_Click"/>
+        </Grid>
+    </Grid>
+</Window>
